@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The North Hammocks Keepers</title>
+  <meta name="description" content="The North Hammocks Keepers Inc conserves the natural islands of Maryland's northern coastal bays. Our website is under construction.">
+  <link rel="icon" href="images/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap">
+  <style>
+    /* Holding page. The full site's stylesheet lives on the main branch;
+       this page carries its own copy of the tokens so it stands alone. */
+    :root {
+      --bg: #F6F8F9;
+      --ink: #10263B;
+      --muted: #566877;
+      --line: #D5DEE4;
+      --sea: #2C6E8F;
+      --sea-deep: #1E4F68;
+      --marsh-soft: #E8F0E1;
+      --sea-soft: #E3EEF4;
+      --display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
+      --body: "Source Sans 3", "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      min-height: 100%;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--body);
+      font-size: 17px;
+      line-height: 1.55;
+    }
+    a { color: var(--sea); text-underline-offset: 2px; }
+    a:hover { color: var(--sea-deep); }
+    a:focus-visible { outline: 2px solid var(--sea); outline-offset: 3px; }
+
+    .sky {
+      background: linear-gradient(180deg, var(--sea-deep) 0%, var(--sea) 100%);
+      color: #fff;
+      padding: clamp(3rem, 10vh, 6rem) 0 0;
+      position: relative;
+    }
+    .wrap { max-width: 44rem; margin: 0 auto; }
+    .sky .wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+    .mark { width: 72px; height: 72px; display: block; margin-bottom: 1.25rem; }
+    .eyebrow {
+      font-family: var(--display);
+      font-size: .9rem;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: #BFD6E3;
+      margin-bottom: .5rem;
+    }
+    h1 {
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: clamp(2.6rem, 8vw, 4.4rem);
+      line-height: 1.02;
+      margin: 0 0 .75rem;
+      text-wrap: balance;
+    }
+    .lead { font-size: 1.2rem; max-width: 36rem; margin: 0 0 2.5rem; color: #E3EEF4; }
+    .wave { display: block; width: 100%; height: 48px; }
+
+    .note {
+      padding: 2rem max(16px, env(safe-area-inset-left, 0px)) 2.5rem max(16px, env(safe-area-inset-right, 0px));
+      flex: 1;
+    }
+    .status {
+      display: inline-block;
+      font-family: var(--display);
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      font-size: .95rem;
+      color: var(--sea-deep);
+      background: var(--sea-soft);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: .3rem .7rem;
+      margin-bottom: 1rem;
+    }
+    .note p { max-width: 36rem; margin: 0 0 1rem; }
+    .contact { font-weight: 600; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.25rem max(16px, env(safe-area-inset-left, 0px)) max(1.25rem, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-right, 0px));
+      color: var(--muted);
+      font-size: .92rem;
+    }
+    footer p { max-width: 44rem; margin: 0 auto .5rem; }
+  </style>
+</head>
+<body>
+
+<div class="sky">
+  <div class="wrap">
+    <img class="mark" src="images/mark.svg" alt="" width="72" height="72">
+    <div class="eyebrow">Ocean City, Maryland · the northern coastal bays</div>
+    <h1>The North Hammocks Keepers</h1>
+    <p class="lead">A new nonprofit conserving the natural islands of Assawoman Bay, Isle of Wight Bay and the St. Martin River, opening them to low-impact recreation, and giving students hands-on learning on the water.</p>
+  </div>
+  <svg class="wave" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 24 Q150 0 300 24 T600 24 T900 24 T1200 24 V48 H0 Z" fill="#F6F8F9"/>
+  </svg>
+</div>
+
+<main class="note">
+  <div class="wrap">
+    <div class="status">Site under construction</div>
+    <p>We are building this site now. The full site, with the islands, our programs, the founding board and how to get involved, arrives in December 2026.</p>
+    <p class="contact">Until then: <a href="mailto:info@northhammockskeepers.org">info@northhammockskeepers.org</a></p>
+  </div>
+</main>
+
+<footer>
+  <p>The North Hammocks Keepers Inc is a Maryland nonprofit corporation. Our application for recognition as a 501(c)(3) public charity is pending with the IRS; once approved, contributions made since November 5, 2026 will be deductible retroactively.</p>
+  <p>© 2026 The North Hammocks Keepers Inc. Ocean City, Maryland.</p>
+</footer>
+
+</body>
+</html>
