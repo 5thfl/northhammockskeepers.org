@@ -31,3 +31,22 @@ The `CNAME` file sets the custom domain. At the registrar:
 | A     | @    | 185.199.110.153  |
 | A     | @    | 185.199.111.153  |
 | CNAME | www  | 5thfl.github.io  |
+
+## Unlisted preview of the full site
+
+`preview-8d77b385/` is a copy of the private repository's `main` for review in a
+real browser: https://www.northhammockskeepers.org/preview-8d77b385/
+
+It is not linked from anywhere, carries `noindex,nofollow`, and `robots.txt`
+asks crawlers to stay out, but anyone with the address can open it. Refresh it
+by copying the private `main` over it (the `sed` line adds the noindex tag):
+
+```
+for f in index islands what-we-do board get-involved contact; do
+  sed 's#<meta charset="utf-8">#<meta charset="utf-8">\n  <meta name="robots" content="noindex,nofollow">#' \
+    ../northhammockskeepers/$f.html > preview-8d77b385/$f.html
+done
+cp -r ../northhammockskeepers/{css,js,images} preview-8d77b385/
+```
+
+Delete the folder on launch day.
